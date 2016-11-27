@@ -78,4 +78,4 @@ Refined Plant Ointment
 -
 Medical Tools
 
-![Still not that bad.](http://i.imgur.com/uqnmfYe.png "Cutting, stitching, and sewing. For yor skin!")
+![Still not that bad.](http://i.imgur.com/uqnmfYe.png "Cutting, stitching, and sewing. For your skin!")
