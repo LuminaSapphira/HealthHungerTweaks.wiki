@@ -10,19 +10,17 @@ Isn't this one obvious? By default, you will now drain hunger at 1/2 the normal 
 When you eat food, you will get an effect called **Satiated**. For the duration of this effect, you will not drain hunger at all. By default, this will last for 30 seconds multiplied by the food value (in half-shanks) of the item.
 
 ### Health Regeneration
-To balance the changes done to food consumption, health regeneration is disabled. However, upon taking damage from the environment (such as falling, drowning, suffocation, cactus, etc...)  you will gain an effect called **Mending** which will slowly restore your health. This effect will not apply if you take too much damage, however (default dropping to 2.5 hearts or lower). Mending will last just long enough to restore your health to before you took damage.
-
-In addition to the mending effect, there are also health kits for recovering damage done by hostile sources, or otherwise un-mendable wounds.
+Normal health regeneration is disabled. Instead, there will be a delay from when you last took damage (default: 10 seconds), then you will begin regenerating health rapidly (default: 1/2 heart per 1/2 second). The delay will reset should you continue to take damage, however, placing an emphasis on reaching cover.
 
 ### Health Kits
-For hostile or other un-mendable sources of damage, it is possible to use health kits to recover health. They are crafted relatively cheaply, and are available even at the beginning of game progression. There are, of course, more expensive variants that restore more health. All of the tiers are:
-* Primitive Health Kit - restores 3 hearts over 12 seconds
-* Standard Health Kit - restores 2 hearts + 3 hearts over 12 seconds
-* Advanced Health Kit - restores 7 hearts + 3 hearts over 12 seconds
+In cases where it may not be feasible to find cover, or in any case where you may want to regenerate health on-demand, it is possible to use health kits to recover health. They are crafted relatively inexpensively, and are available even at the beginning of game progression. There are, of course, more expensive variants that restore more health. All of the tiers are:
+* Primitive Health Kit - restores 1 heart <sup>*(its cheap)*</sup>
+* Standard Health Kit - restores 3 hearts
+* Advanced Health Kit - restores 6 hearts
 
 Even the advanced kit isn't all *that* expensive (just some iron and some other natural materials).
 
-Health kits are limited, however. They are only able to restore you to 7 hearts instantly - the rest will have to come from their regeneration effect.
+Health kits are limited, however. You may only use one every 30 seconds.
 
 **Please read below for information about using Health Kits.**
 
