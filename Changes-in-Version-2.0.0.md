@@ -1,5 +1,3 @@
-#Changes in Version 2.0.0
-
 A large number of changes were made in version 2.0.0. If you are familiar with v1.0.0, please read the following.
 
 ###Mending has been removed
